@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  # Vitest and Jest work without these.
+  '@parcel/watcher': false
+  unrs-resolver: false

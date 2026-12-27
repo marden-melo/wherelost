@@ -1,0 +1,27 @@
+name: Something is wrong
+description: wherelost crashed, accused a line that keeps the context, missed one that loses it or changed how your app behaves
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and what it printed. Replace private names.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Show where the context starts and where it is read
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: wherelost, Node.js, the library in the report and your system
+      placeholder: wherelost 0.1.0, Node.js 24.21.0, multer 1.4.4, macOS
+    validations:
+      required: true
